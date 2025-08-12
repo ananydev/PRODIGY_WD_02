@@ -1,0 +1,82 @@
+:root {
+  --bg-dark: #0d0d0d;
+  --bg-light: #f7f7f7;
+  --text-dark: white;
+  --text-light: #111;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  background: var(--bg-dark);   /* ✅ Start in dark mode */
+  color: var(--text-dark);      /* ✅ White text on dark bg */
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.5s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  border: 1px solid var(--glass-border);
+  z-index: 10;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.time {
+  font-size: 3rem;
+  margin: 20px 0;
+}
+
+.time span {
+  display: inline-block;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+span.changed {
+  transform: scale(1.2) rotateX(15deg);
+  color: #ff4081;
+}
+
+.buttons button {
+  background: linear-gradient(to right, #fc466b, #3f5efb);
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  margin: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.4rem;
+  transition: transform 0.2s ease;
+}
+
+.buttons button:hover {
+  transform: scale(1.1);
+}
+
+.laps {
+  margin-top: 20px;
+  max-height: 150px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.laps div {
+  margin: 6px 0;
+  padding: 6px 12px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
